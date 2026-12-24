@@ -885,13 +885,22 @@
 </div>
 
 
-<!-- Zurück nach oben Schaltfläche -->
-<div style="text-align: center; margin: 40px 0 20px 0;">
-  <button onclick="window.scrollTo({top: 0, behavior: 'smooth'});" 
-          style="padding: 12px 24px; font-size: 16px; background-color: #2c5e50; color: white; border: none; border-radius: 6px; cursor: pointer;">
-    ↑ Zurück nach oben
-  </button>
-</div>
+<!-- Navigation: Zurück zur Übersicht & Zurück nach oben -->
+    <div style="display: flex; justify-content: center; align-items: center; gap: 15px; flex-wrap: wrap; margin: 40px 0 20px 0;">
+        <a href="https://merkzettel.github.io/reise-zentrale/" 
+           style="padding: 12px 24px; font-size: 16px; font-family: sans-serif; background-color: #ffffff; color: #2c5e50; border: 2px solid #2c5e50; border-radius: 6px; text-decoration: none; font-weight: bold; box-shadow: 0 2px 5px rgba(0,0,0,0.06); transition: all 0.2s;"
+           onmouseover="this.style.backgroundColor='#f0fdf4';" 
+           onmouseout="this.style.backgroundColor='#ffffff';">
+            ← Zurück zur Übersicht
+        </a>
+
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'});" 
+                style="padding: 12px 24px; font-size: 16px; font-family: sans-serif; background-color: #2c5e50; color: white; border: 2px solid #2c5e50; border-radius: 6px; cursor: pointer; font-weight: bold; box-shadow: 0 2px 5px rgba(0,0,0,0.1); transition: background 0.2s;"
+                onmouseover="this.style.backgroundColor='#1f443a'; this.style.borderColor='#1f443a';" 
+                onmouseout="this.style.backgroundColor='#2c5e50'; this.style.borderColor='#2c5e50';">
+            ↑ Zurück nach oben
+        </button>
+    </div>
 
 <div id="YFB_"><script type="text/javascript" async src="https://www.yogizaehler.de/Besucherzaehler/z_003.php?id=0463465726&besucher&f1=lime&f2=$DDDDDD&f3=$8B78FE&f4=$5050BB&f5=white"></script></div><noscript><img src="https://www.yogizaehler.de/Besucherzaehler/z_000.php?id=0463465726" alt=""></noscript>
 
